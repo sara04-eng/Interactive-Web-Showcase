@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Interactive Web Showcase</title>
+  <!-- Google Fonts: Fraunces (display), Inter (body), JetBrains Mono (clock/labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22">
+            <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="12" y1="12" x2="12" y2="6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="12" y1="12" x2="16" y2="13.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+       Interactive Web
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#slider" class="nav-link">Slider</a></li>
+          <li><a href="#game" class="nav-link">Game</a></li>
+          <li><a href="#clock" class="nav-link">Clock</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME / HERO SECTION ============ -->
+    <section id="home" class="section hero">
+      <div class="hero-dial" aria-hidden="true">
+        <div class="dial-ring"></div>
+        <div class="dial-ring dial-ring--inner"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">A small study in motion</p>
+  <h1>
+Modern Web Experiments
+<em>Built with HTML, CSS & JavaScript</em>
+</h1>
+        <p class="hero-description">
+          This page moves through four quiet experiments &mdash; a sliding line,
+          a shifting gradient, a game of patience, and a clock that never stops.
+        </p>
+        <a href="#slider" class="hero-scroll">
+          <span>Begin scrolling</span>
+          <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 2v11M3 9l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ SLIDER SECTION (pure CSS sliding text) ============ -->
+    <!-- ============ SLIDER SECTION (pure CSS sliding text) ============ -->
+<section id="slider" class="section slider-section">
+  <div class="section-heading">
+    <span class="section-number">01</span>
+    <h2>Sliding Highlights</h2>
+    <p>A smooth sliding text animation built entirely with CSS keyframes.</p>
+  </div>
+
+  <div class="slide-lines">
+    <div class="slide-line" style="--delay:0s">
+      <span class="slide-bar"></span>
+      <span class="slide-text">Clean Code</span>
+    </div>
+
+    <div class="slide-line" style="--delay:0.25s">
+      <span class="slide-bar"></span>
+      <span class="slide-text">Modern Design</span>
+    </div>
+
+    <div class="slide-line" style="--delay:0.5s">
+      <span class="slide-bar"></span>
+      <span class="slide-text">Interactive Experience</span>
+    </div>
+  </div>
+</section>
+    <!-- ============ ANIMATED GRADIENT SECTION (pure CSS) ============ -->
+    <section id="gradient" class="section gradient-section">
+      <div class="gradient-panel">
+        <div class="gradient-panel-text">
+          <span class="section-number section-number--light">02</span>
+<h2>Animated Gradient</h2>
+<p>A dynamic gradient background powered entirely by CSS animations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TIC TAC TOE GAME SECTION ============ -->
+    <section id="game" class="section game-section">
+      <div class="section-heading">
+        <span class="section-number">03</span>
+        <h2>Tic&nbsp;&middot;&nbsp;Tac&nbsp;&middot;&nbsp;Toe</h2>
+        <p>Two players. Nine squares. One line wins.</p>
+      </div>
+
+      <div class="game-wrap">
+        <p class="game-status" id="gameStatus">Player <strong id="turnLabel">X</strong>'s turn</p>
+
+        <div class="board" id="board" role="grid" aria-label="Tic tac toe board">
+<!-- Tic Tac Toe cells -->
+           <button class="cell" data-index="0" role="gridcell" aria-label="cell 1"></button>
+          <button class="cell" data-index="1" role="gridcell" aria-label="cell 2"></button>
+          <button class="cell" data-index="2" role="gridcell" aria-label="cell 3"></button>
+          <button class="cell" data-index="3" role="gridcell" aria-label="cell 4"></button>
+          <button class="cell" data-index="4" role="gridcell" aria-label="cell 5"></button>
+          <button class="cell" data-index="5" role="gridcell" aria-label="cell 6"></button>
+          <button class="cell" data-index="6" role="gridcell" aria-label="cell 7"></button>
+          <button class="cell" data-index="7" role="gridcell" aria-label="cell 8"></button>
+          <button class="cell" data-index="8" role="gridcell" aria-label="cell 9"></button>
+        </div>
+
+        <div class="game-controls">
+          <div class="scoreboard">
+            <div class="score"><span>X</span><strong id="scoreX">0</strong></div>
+            <div class="score"><span>Draws</span><strong id="scoreD">0</strong></div>
+            <div class="score"><span>O</span><strong id="scoreO">0</strong></div>
+          </div>
+          <button class="btn-reset" id="resetGame">Restart round</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ANALOG CLOCK SECTION ============ -->
+    <section id="clock" class="section clock-section">
+      <div class="section-heading">
+        <span class="section-number">04</span>
+        <h2>The analog clock</h2>
+        <p>Built with absolute positioning and a single rotating transform per hand.</p>
+      </div>
+<div class="clock-face" id="clockFace" aria-hidden="true">
+        <div class="clock-tick" style="--i:0"></div>
+        <div class="clock-tick" style="--i:1"></div>
+        <div class="clock-tick" style="--i:2"></div>
+        <div class="clock-tick" style="--i:3"></div>
+        <div class="clock-tick" style="--i:4"></div>
+        <div class="clock-tick" style="--i:5"></div>
+        <div class="clock-tick" style="--i:6"></div>
+        <div class="clock-tick" style="--i:7"></div>
+        <div class="clock-tick" style="--i:8"></div>
+        <div class="clock-tick" style="--i:9"></div>
+        <div class="clock-tick" style="--i:10"></div>
+        <div class="clock-tick" style="--i:11"></div>
+
+        <div class="clock-number clock-number--12">12</div>
+        <div class="clock-number clock-number--3">3</div>
+        <div class="clock-number clock-number--6">6</div>
+        <div class="clock-number clock-number--9">9</div>
+
+        <div class="hand hour-hand" id="hourHand"></div>
+        <div class="hand minute-hand" id="minuteHand"></div>
+        <div class="hand second-hand" id="secondHand"></div>
+        <div class="clock-center"></div>
+      </div>
+
+      <p class="digital-time" id="digitalTime">00:00:00</p>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Sara Nabil Abu Odeh. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
